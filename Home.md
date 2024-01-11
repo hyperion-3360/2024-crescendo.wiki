@@ -1,4 +1,4 @@
-# Bienvenu au wiki de Hyperion 3360 Crescendo 2024!
+# Bienvenue au wiki de Hyperion 3360 Crescendo 2024!
 
 ## Liste des tâches à accomplir pour la saison (celle liste sera régulièrement mise à jour!)
 * fonctionnement des swerves WCP  sur la mini mule avec WPIlib 2024
