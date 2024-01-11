@@ -1,5 +1,7 @@
 # Bienvenue au wiki de Hyperion 3360 Crescendo 2024!
 
+[Nos équipes](https://github.com/hyperion-3360/2024-crescendo/wiki/Teams)
+
 ## Liste des tâches à accomplir pour la saison (celle liste sera régulièrement mise à jour!)
 * fonctionnement des swerves WCP  sur la mini mule avec WPIlib 2024
 * Odométrie (incorporant les données du gyroscope)
