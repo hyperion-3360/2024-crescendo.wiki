@@ -27,5 +27,6 @@
 * mise à jour du rio 1.0 avec wpilib 2024
 * valider le debugger avec wpilib 2024
 * mise à jours du firmware des swerves avec tuner pour pheonix 6
+* configurer l'ordi tour que nous avons reçu en commandite de FIRST
 
 
