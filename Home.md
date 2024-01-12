@@ -5,6 +5,7 @@
 ## Liste des tâches à accomplir pour la saison (celle liste sera régulièrement mise à jour!)
 * [ ] fonctionnement des swerves WCP  sur la mini mule avec WPIlib 2024
 * [ ] Odométrie (incorporant les données du gyroscope)
+* [ ] Utiliser sysID // setup PID
 * [ ] le bring up du Jetson
 * [ ] l’évaluation de la caméra de conduite
 * [ ] l’évaluation de la caméra de recul
