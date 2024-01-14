@@ -6,7 +6,7 @@
 * [ ] fonctionnement des swerves WCP  sur la mini mule avec WPIlib 2024
 * [ ] Odométrie (incorporant les données du gyroscope)
 * [ ] Utiliser sysID // setup PID
-* [ ] le bring up du Jetson
+* [x] le bring up du Jetson : [JestonVision repo](https://github.com/hyperion-3360/JetsonVision)
 * [ ] l’évaluation de la caméra de conduite
 * [ ] l’évaluation de la caméra de recul
 * [ ] choix d’un viewer et d’une méthode d’encodage des stream video
@@ -26,7 +26,7 @@
 * [ ] les différentes commandes
 
 * [ ] mise à jour du rio 1.0 avec wpilib 2024
-* [ ] valider le debugger avec wpilib 2024
+* [x] valider le debugger avec wpilib 2024
 * [ ] mise à jours du firmware des swerves avec tuner pour pheonix 6
 * [ ] configurer l'ordi tour que nous avons reçu en commandite de FIRST
 
